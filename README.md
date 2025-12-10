@@ -104,10 +104,11 @@ me.say_hi()
 
 ## 📚 Currently Learning
 
-- 🎓 **TOGAF® 10 Practitioner & Foundation** (Expected Dec 2024)
+- 🎓 **TOGAF® 10 Practitioner & Foundation** (Certified)
 - ☁️ **Microsoft Azure Solutions Architect Expert** (AZ-305)
 - 💡 **Advanced RAG Architectures** and **Agent Orchestration Patterns**
 - 🔧 **Model Context Protocol (MCP)** for AI-assisted development
+- ⚙️ **AI Ready Developer and Consultant** for AI Assisted Development and AI Agent Development
 
 ## 🎓 Certifications
 
