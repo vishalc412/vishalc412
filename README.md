@@ -19,7 +19,7 @@ class VishalChawla:
     def __init__(self):
         self.role = "Technical Architect"
         self.location = "Delhi, India"
-        self.experience = "13+ years"
+        self.experience = "14+ years"
         self.current_focus = ["AWS Serverless", "GenAI", "AI Agents", "Cloud Architecture"]
         self.learning = ["Advanced RAG Systems", "Multi-Agent Orchestration", "TOGAF 10"]
         
