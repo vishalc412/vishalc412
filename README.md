@@ -12,7 +12,7 @@
 
 **Solution & Technical Architect | AI & Cloud Specialist**
 
-I'm a passionate technologist with 13+ years of experience architecting scalable, secure, and innovative enterprise solutions. Currently specializing in **AWS Serverless Architecture** and **AI-Enabled Development**, I love solving complex technical challenges and driving digital transformation.
+I'm a passionate technologist with 14+ years of experience architecting scalable, secure, and innovative enterprise solutions. Currently specializing in **AWS Serverless Architecture** and **AI-Enabled Development**, I love solving complex technical challenges and driving digital transformation.
 
 ```python
 class VishalChawla:
